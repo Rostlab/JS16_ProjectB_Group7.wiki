@@ -20,15 +20,18 @@ console.log(chars['edmure tully']);
 gotarffplod.getPlod('name');
 `
 
-given a name, returns his plod, if he is still alive
+given a name, returns his plod, if he is still alive.
+
 returns undefined if the name does not exist or is a dead character 
 
 ### getTop
 `
 gotarffplod.getTop(num_top);
 `
-return num_top charachters with the highest PLOD
-the default value is 10 
+
+return num_top charachters with the highest PLOD.
+
+The default value is 10 
 
 ### geTopPredicted
 `
@@ -36,26 +39,28 @@ gotarffplod.getTopPredicted(num_top);
 `
 
 return num_top charachters with the highest predicted probability.
-the default value is 10
+
+The default value is 10
 
 ### getAttrRank
 `
 gotarffplod.getAttrRank('attr_name');
 `
 
-return the current ranking of the specified attribute
-the ranking is how much the attribute is important for the prediction
+return the current ranking of the specified attribute.
+
+The ranking is how much the attribute is important for the prediction
 
 ### getAllCharPredictions
 `
 gotarffplod.getAllCharPredictions();
 `
 
-return all the predictions of the alive characters in a map (name->plod)
+Return all the predictions of the alive characters in a map (name->plod)
 
 ### getAllAttrRanks
 `
 gotarffplod.getAllAttrRanks();
 `
 
-returns all the ranks of the attributes in a map (attr_name->rank)
+Return all the ranks of the attributes in a map (attr_name->rank)
