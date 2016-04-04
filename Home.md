@@ -64,3 +64,40 @@ gotarffplod.getAllAttrRanks();
 `
 
 Return all the ranks of the attributes in a map (attr_name->rank)
+
+
+# examples
+
+After require, we will need to call init() once to fill the data structures.
+
+```
+gotarffplod = require('npm.js');  
+gotarffplod.init();
+```
+Now we are ready to use all the functionality.  
+
+Get PLODs of specific characters:  
+```
+gotarffplod.getPlod("Samwell Tarly");   // 0.719
+gotarffplod.getPlod("Eddard Stark");    // undefined, because he's already dead
+```
+
+Get contribution ranking of an attribute:  
+```
+gotarffplod.getAttrRank("house");    // 0.075
+```
+
+Get the TOP-20 list of characters most likely to die:  
+```
+gotarffplod.getTop(20);    // [ ['cersei lannister', 1], ... ] 
+```
+
+Get all characters and attributes:  
+```
+var chars = gotarffplod.getAllCharPredictions();
+console.log(chars);                   // {'edmure tully': 0.993, ...}
+console.log(chars['edmure tully']);   // 0.993
+
+var attrs = gotarffplod.getAllAttrRanks();
+console.log(attrs);                   // {house: 0.075, ...}
+```
