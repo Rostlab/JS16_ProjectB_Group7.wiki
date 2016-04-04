@@ -20,7 +20,7 @@ after require, we will need to init the data structures.
 gotarffplod.init();
 `
 
-now we are ready to use all the functionality. This example shows how to get all the plods and prints one of them
+now we are ready to use all the functionality. This example get all the plods and print one of them
 
 `
 var chars = gotarffplod.getAllCharPredictions();
