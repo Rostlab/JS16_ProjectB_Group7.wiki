@@ -14,43 +14,39 @@ Initializes the data structures. This is required before using the other functio
 gotarffplod.getPlod('name');
 `
 
-given a name, returns his plod, if he is still alive.
-
-returns undefined if the name does not exist or is a dead character 
+Given a name of a character, returns his PLOD.  
+Returns `undefined` if the character does not exist.
 
 ### getTop
 `
 gotarffplod.getTop(num_top);
 `
 
-return num_top charachters with the highest PLOD.
+Returns `num_top` alive characters with the highest PLOD.  
+Parameter `num_top` is optional. The default value is 10. 
 
-The default value is 10 
-
-### geTopPredicted
+### getTopPredicted
 `
 gotarffplod.getTopPredicted(num_top);
 `
 
-return num_top charachters with the highest predicted probability.
-
-The default value is 10
+Returns `num_top` characters with the highest PLOD.  
+Parameter `num_top` is optional. The default value is 10. 
 
 ### getAttrRank
 `
 gotarffplod.getAttrRank('attr_name');
 `
 
-return the current ranking of the specified attribute.
-
-The ranking is how much the attribute is important for the prediction
+Returns the contribution ranking of the specified attribute.  
+This ranking shows how important the attribute is for the prediction.
 
 ### getAllCharPredictions
 `
 gotarffplod.getAllCharPredictions();
 `
 
-Return all the predictions of the alive characters in a map (name->plod)
+Return all the predictions of the characters in a map (name->plod)
 
 ### getAllAttrRanks
 `
@@ -60,7 +56,7 @@ gotarffplod.getAllAttrRanks();
 Return all the ranks of the attributes in a map (attr_name->rank)
 
 
-# examples
+# Examples
 
 After require, we will need to call init() once to fill the data structures.
 
@@ -73,7 +69,6 @@ Now we are ready to use all the functionality.
 Get PLODs of specific characters:  
 ```
 gotarffplod.getPlod("Samwell Tarly");   // 0.719
-gotarffplod.getPlod("Eddard Stark");    // undefined, because he's already dead
 ```
 
 Get contribution ranking of an attribute:  
